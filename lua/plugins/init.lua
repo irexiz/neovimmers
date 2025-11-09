@@ -1,0 +1,16 @@
+return {
+	{ import = "plugins.lsp.lspconfig" },
+	{ import = "plugins.lsp.lualine" },
+	{ import = "plugins.lsp.hover" },
+	{ import = "plugins.themes.base16" },
+	{ import = "plugins.utils.cmp" },
+	{ import = "plugins.utils.nvim-tree" },
+	{ import = "plugins.utils.rooter" },
+	{ import = "plugins.utils.fzf-lua" },
+	{ import = "plugins.utils.bufferline" },
+	{ import = "plugins.utils.quickscope" },
+	{ import = "plugins.utils.sneak" },
+	{ import = "plugins.utils.nui" },
+	{ import = "plugins.utils.treesitter" },
+	{ import = "plugins.utils.gitsigns" },
+}
